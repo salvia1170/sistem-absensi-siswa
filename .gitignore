@@ -1,0 +1,13 @@
+# Local databases may contain student and attendance records.
+*.db
+*.sqlite
+*.sqlite3
+
+# Python environments and generated files.
+.venv/
+.absensi_env/
+__pycache__/
+*.py[cod]
+
+# Streamlit secrets.
+.streamlit/secrets.toml
